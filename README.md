@@ -2,7 +2,7 @@
 
 홍영찬 · 제20~22대 국회 회의록을 활용한 의원별 발언 자료
 
-**[자동 분류 결과 열람](docs/AUTO.md)**　·　**[연구자 포함 11건 전문 읽기](docs/INCLUDED.md)**　·　**[의원 이름으로 찾기](docs/ACCESS.md)**　·　**[전체 자료 ZIP 내려받기](https://github.com/hongchan-github/nkpd-data/archive/refs/heads/main.zip)**
+**[자동 분류 결과 열람](docs/AUTO.md)**　·　**[연구자 포함 11건 전문 읽기](docs/INCLUDED.md)(분류 중)**　·　**[의원 이름으로 찾기](docs/ACCESS.md)**　·　**[전체 자료 ZIP 내려받기](https://github.com/hongchan-github/nkpd-data/archive/refs/heads/main.zip)**
 
 ## 자료 열람
 
