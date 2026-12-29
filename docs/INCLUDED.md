@@ -1,4 +1,6 @@
-# 포함 판정 발언 전문
+# 연구자가 포함한 발언 전문
+
+[규칙 기반 자동 분류는 별도 표에서 확인할 수 있다.](AUTO.md)
 
 [의원별 자료](ACCESS.md) · [CSV](../data/included.csv) · [JSON](../data/included.json)
 

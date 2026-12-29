@@ -23,6 +23,10 @@ python3 src/read.py --meeting 55017 --download > meeting_55017.txt
 
 이미 원자료를 보유한 경우 --download 대신 --source 뒤에 파일이 있는 폴더를 지정한다. AI로 전체 회의를 검토하려면 생성한 텍스트 파일을 첨부한다. 발언 순번과 화자 표기는 원자료 기준이다.
 
+## 자동 분류 자료
+
+[자동 분류표](AUTO.md)의 source_key는 대수/회의번호/발언 순번, auto_label은 규칙이 부여한 잠정 범주다. 연구자가 판정한 발언의 m3_status와 구분한다.
+
 ## 열 이름
 
 | 열 | 의미 |
